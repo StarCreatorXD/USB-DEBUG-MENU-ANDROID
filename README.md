@@ -48,3 +48,4 @@ A lightweight Windows batch utility (`adb_tool.bat`) for managing Android device
 * **Screen recording (`7`) exits or hangs:** `cmd.exe` parsing, code pages, delayed expansion, or DRM/protected screens can cause early exits or empty pulls.
 * **Notes & text spacing:** Different OEM skins (HyperOS/MIUI, One UI, Keep) handle `SEND` intents and `input text` inconsistently.
 * **Unauthorized / missing device:** Verify `adb devices` shows `device` rather than `unauthorized` or `offline`.
+  this tool is not a rat or malware open source btw
